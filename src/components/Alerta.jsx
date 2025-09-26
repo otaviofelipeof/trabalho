@@ -6,7 +6,7 @@ function Alerta({ tipo }) {
   } else if (tipo === 'erro') {
     return <p className="alert error">Ocorreu um erro.</p>
   } else {
-    return <p className="alert">Mensagem genérica.</p>
+    return <p className="alert">Aviso: Nenhuma ação definida.</p>
   }
 }
 

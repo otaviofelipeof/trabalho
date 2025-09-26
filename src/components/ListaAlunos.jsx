@@ -1,7 +1,7 @@
 import React from 'react'
 
 function ListaAlunos() {
-  const alunos = ['Ana', 'João', 'Maria', 'Pedro', 'Lucas', 'Mariana', 'Otávio']
+  const alunos = ['Ana', 'José', 'Maria', 'Lucas', 'Mariana', 'Otávio']
   return (
     <div>
       <h3>Lista de Alunos</h3>

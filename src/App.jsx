@@ -16,7 +16,7 @@ export default function App() {
       <main>
         <section className="welcome">
           <h2>Bem-vindo, Otávio</h2>
-          <p>Este projeto implementa os requisitos do Trabalho 01 (To-Do list + componentes).</p>
+          <p> Mini Aplicação React com Versionamento no Github.</p>
         </section>
 
         <section>
@@ -46,12 +46,12 @@ export default function App() {
         </section>
 
         <section>
-          <h3>To-Do List (Funcionalidade principal)</h3>
+          <h3>To-Do List</h3>
           <TodoList />
         </section>
       </main>
 
-      <Footer disciplina="ADS 2MA" curso="Análise e Desenvolvimento de Sistemas" />
+      <Footer disciplina="ADS 2MA" curso="Front-End Frameworks" />
     </div>
   )
 }
